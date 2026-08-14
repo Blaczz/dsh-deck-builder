@@ -1,0 +1,6 @@
+# dsh-deck-builder bundle patch layer.
+# Inserted as its own profile layer when installed via `dsh plugin add`.
+
+- insert:
+    - id: deck-builder
+      name: 'dsh-deck-builder'
